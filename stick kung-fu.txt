@@ -1,0 +1,39 @@
+map editor
+maps are sets of vertices
+players are sets of vertices defined by larm, rarm, etc.
+	MUST BE LINKED AT A COMMON VERTEX
+need a way to show maps as being made and need an interface for making them
+
+
+process based off of a layer of lines
+use a balance system (punch=balance forward, kick=balance backward)
+instead of writing animations, generalize to a "follows" function
+	is like string movement
+	use a max and min angle idea
+	give each body part a "weight"
+	follow the given vertex in a set way
+	can use this for attack and hit
+	will enable fluid movement and multiple attacks and combo's
+need a basic AI
+	this can be based off of the balance system
+the opponent dies if they fall on the ground or can use a hitpoints system
+can do bosses by changing properties
+	make vertices farther apart for bigger
+	more hitpoints or since bigger is harder to knock over
+need sounds
+	punching
+	kicking
+	hitting
+	dying
+	screaming
+have 3 levels
+	kung-fu master (lower body)
+	balanced (overall)
+	street fighter (upper body)
+set animation bools in characterhandler
+deal with movement in character based off of animation
+	
+
+multi-player
+	sync
+	2 person DM

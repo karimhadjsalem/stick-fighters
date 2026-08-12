@@ -1,0 +1,90 @@
+example map:
+
+100 25
+*
+0
+*
+1 1 1 4.5 1 10.5
+*
+1 0 2.34 3.5 5.6 1.25
+2 0 2.04 2.45 5.6 4.0
+3 0 3.30 5.60 20.3 0
+*
+1 1 1 5
+0 2 1 8
+*
+2 0 1.2 2.3 4.3 3.2
+
+
+Each section is separated by an '*'.
+
+Section 0: Map Demensions
+-Ignored by Map Parser (only for Map Editor)
+-Consists of 2 numbers
+
+Section 1: Map Type
+-This section describes the map in the file.
+-0=SP, 1=MP
+
+Section 2: Playerground (walls, floors)
+-This section gives the coordinates to draw all the objects in which the player can collide with.
+ Namely, floors to walk on, and walls the player can't pass through.
+-Will usually always be straight lines. (We don't think we'll use anything else).
+
+Section 3: Background (scenery)
+-This section gives the coordinates to draw all the objects which will lie behind the player ground.
+-The player will not be able to interact with these objects, they are purely for aesthetic.
+
+Section 4: Players
+-This section gives the coordinates for each player model whether human or computer controlled.
+-1=Human player, 0=Computer player
+-The Second value is body type: 1=upper body, 2=balanced, 3=lower body
+
+
+Section 5: End of Level box
+-Should always be a single box.
+-gives coordinates for upper left and bottom right corner.
+
+
+------------------------------------------------------------------------------------------------------
+
+
+Object Schema:
+each line, box, and circle have the form:
+	a b c d e f
+Each parameter is separated by one space of whitespace.
+Where:
+	a	= object type(1=line, 2=box, 3=circle)
+	b	= (*Map Editor only*)Playerground or Background boolean value. Can be ignored by game engine.
+	c,d,e,f = Coordinates to draw the current object.
+		   (c, d) = (x1, y1)	(e, f) = (x2, y2)
+		   Lines:  draw line from (c, d) to (e, f)
+		   Boxes:  (c, d) = top left corner, (e, f) = bottom right corner.
+		   Circle: (c, d) = center, e = radius, f not used.
+
+Player Position Schema:
+each player position has the form:
+	a b c d
+Each parameter is separated by one space of whitespace.
+Where:
+	a   = player type (1=human, 0=computer)
+	b   = body type (0=upper body, 1=balanced, 2=lower body)
+	c,d = coordinates to the bottom middle of the player model (the point on the ground between the legs)
+		The period in the diagram below marks the spot which is saved in the map file for player positions.
+		Assume that the box represents the general area in which the player occupies.
+	
+			 _______________
+			|		|
+			|		|
+			|		|
+			|		|
+			|		|
+			|		|
+			|		|
+			|		|
+			|		|
+			|		|
+			|		|
+			|		|
+			|		|
+	________________|_______._______|___________________

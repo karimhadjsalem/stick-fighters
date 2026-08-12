@@ -1,0 +1,36 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: stick - Win32 Debug--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating temporary file "C:\DOCUME~1\Karim\LOCALS~1\Temp\RSP10.tmp" with contents
+[
+/nologo /MLd /W3 /Gm /GX /ZI /Od /D "WIN32" /D "_DEBUG" /D "_WINDOWS" /D "_MBCS" /Fp"Debug/stick.pch" /YX /Fo"Debug/" /Fd"Debug/" /FD /GZ /c 
+"E:\Documents\VG\stick\character.cpp"
+]
+Creating command line "cl.exe @C:\DOCUME~1\Karim\LOCALS~1\Temp\RSP10.tmp" 
+Creating temporary file "C:\DOCUME~1\Karim\LOCALS~1\Temp\RSP11.tmp" with contents
+[
+kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib OpenGL32.lib GLu32.lib GLaux.lib WINMM.LIB /nologo /subsystem:windows /incremental:yes /pdb:"Debug/stick.pdb" /debug /machine:I386 /out:"Debug/stick.exe" /pdbtype:sept 
+.\Debug\ARB_Multisample.obj
+.\Debug\character.obj
+.\Debug\cPerformanceTimer.obj
+.\Debug\engine.obj
+.\Debug\main.obj
+]
+Creating command line "link.exe @C:\DOCUME~1\Karim\LOCALS~1\Temp\RSP11.tmp"
+<h3>Output Window</h3>
+Compiling...
+character.cpp
+Linking...
+
+
+
+<h3>Results</h3>
+stick.exe - 0 error(s), 0 warning(s)
+</pre>
+</body>
+</html>

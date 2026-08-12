@@ -1,0 +1,15 @@
+resolution 
+	800x600
+	1024x768
+	1280x1024
+color quality 
+	16
+	24
+	32 bit
+anti-aliasing 
+	1x
+	2x
+	4x
+full screen
+	on
+	off

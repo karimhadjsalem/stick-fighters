@@ -1,0 +1,28 @@
+add movement vectors to body parts
+
+keep movement vector simple
+punch and kick to head level at all times (relative to drawing and length of body pieces)
+	maybe add possibility of high and low punch
+
+default position
+always one foot on the ground unless jumping
+	if jumping allowed to do a double kick
+
+add together movement vectors for different things... such as if jumping and punching then get addition of the y and x with the punch y and x
+
+pre-define all movement vectors for different actions
+pre-define all velocity vectors for actions
+
+add bools for jumping and ducking (check feet, etc.)
+add a walk animation if it's not already there
+
+can i get rid of the magnitude function?
+rework moveto functions to use matrices?
+
+
+
+single player:
+	translate and dispatch in main
+	pass the keys array
+	pass key define array
+	match them and pass a keys pressed array + dt

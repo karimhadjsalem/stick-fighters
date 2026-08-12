@@ -1,0 +1,8 @@
+left 74
+right 34
+jump 35
+duck 35
+punch 74
+kick 70
+block 70
+sound 0

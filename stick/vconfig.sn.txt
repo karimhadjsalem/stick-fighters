@@ -1,0 +1,4 @@
+resolx 800
+depth 16
+aalias 0
+fullscreen 0
